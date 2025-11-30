@@ -28,6 +28,11 @@ export const metadata: Metadata = {
     "Cócteles premium",
   ],
   authors: [{ name: "Montana Rum" }],
+  icons: {
+    icon: "/logo1.png",
+    shortcut: "/logo1.png",
+    apple: "/logo1.png",
+  },
   openGraph: {
     title: "Montana Rum | Caribbean Premium Rum",
     description:

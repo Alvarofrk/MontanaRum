@@ -386,7 +386,7 @@ export default function Home() {
         <div className="site-header__inner">
           <a className="brand" href="#hero" aria-label="Inicio">
             <Image
-              src="/logo1.png"
+              src="/logo2.png"
               alt="Montana Rum"
               width={100}
               height={40}
