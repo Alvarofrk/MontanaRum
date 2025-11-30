@@ -59,7 +59,56 @@ Esto generará una carpeta `.next` con la aplicación optimizada.
 
 ## 🚢 Despliegue
 
-### Opción 1: Vercel (Recomendado)
+### Opción 1: Render (Configurado)
+
+Render es una plataforma de hosting que ofrece un plan gratuito y es ideal para aplicaciones Next.js.
+
+#### Configuración Automática (usando render.yaml)
+
+El proyecto incluye un archivo `render.yaml` que configura automáticamente el despliegue:
+
+1. **Crea una cuenta en Render**:
+   - Ve a [render.com](https://render.com) y crea una cuenta gratuita
+
+2. **Conecta tu repositorio**:
+   - En el dashboard de Render, haz clic en "New +" → "Blueprint"
+   - Conecta tu repositorio de GitHub/GitLab/Bitbucket
+   - Render detectará automáticamente el archivo `render.yaml` y configurará todo
+
+3. **O crea un servicio Web manualmente**:
+   - Haz clic en "New +" → "Web Service"
+   - Conecta tu repositorio
+   - Configura:
+     - **Name**: `montana-rum` (o el nombre que prefieras)
+     - **Environment**: `Node`
+     - **Build Command**: `npm install && npm run build`
+     - **Start Command**: `npm start`
+     - **Plan**: Free (o el plan que prefieras)
+
+4. **Variables de entorno** (si las necesitas):
+   - En la sección "Environment" del servicio
+   - Agrega variables como `NODE_ENV=production`
+   - Render automáticamente configura `PORT`
+
+5. **Despliegue automático**:
+   - Cada push a la rama principal desplegará automáticamente
+   - Puedes configurar ramas específicas en la configuración
+
+#### Notas importantes para Render:
+
+- ✅ El proyecto ya está configurado con `engines` en `package.json` para especificar Node.js 18+
+- ✅ Render usa Node.js 20 por defecto, que es compatible
+- ✅ El puerto se configura automáticamente mediante la variable de entorno `PORT`
+- ✅ El archivo `render.yaml` está listo para usar
+- ⚠️ El plan gratuito puede "dormir" después de 15 minutos de inactividad (primera carga puede ser lenta)
+
+#### Solución de problemas:
+
+- Si el build falla, verifica los logs en el dashboard de Render
+- Asegúrate de que todas las dependencias estén en `dependencies` (no solo en `devDependencies`)
+- Si necesitas variables de entorno, configúralas en el dashboard antes del primer despliegue
+
+### Opción 2: Vercel (Recomendado)
 
 Vercel es la plataforma creada por el equipo de Next.js y ofrece la forma más sencilla de desplegar.
 
