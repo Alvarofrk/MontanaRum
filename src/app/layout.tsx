@@ -29,7 +29,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Montana Rum" }],
   icons: {
-    icon: "/logo1.png",
+    icon: [
+      { url: "/logo1.png", type: "image/png" },
+    ],
     shortcut: "/logo1.png",
     apple: "/logo1.png",
   },
