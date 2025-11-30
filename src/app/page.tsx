@@ -844,8 +844,7 @@ export default function Home() {
                   loop
                   playsInline
                 >
-                  <source src="/global.mov" type="video/quicktime" />
-                  <source src="/global.mov" type="video/mp4" />
+                  <source src="/global.mp4" type="video/mp4" />
                 </video>
               </div>
             </div>
