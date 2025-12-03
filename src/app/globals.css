@@ -1704,8 +1704,9 @@ section {
 
 @media (min-width: 1024px) {
   .presence-layout {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1.2fr 0.8fr;
     gap: 4rem;
+    align-items: stretch;
   }
 }
 
@@ -1768,15 +1769,20 @@ section {
 .presence-video-wrapper {
   position: relative;
   width: 100%;
+  height: 100%;
+  min-height: 600px;
   overflow: hidden;
   border-radius: var(--radius-lg);
   border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .presence-video {
   width: 100%;
-  height: auto;
-  min-height: 300px;
+  height: 100%;
+  min-height: 600px;
   object-fit: cover;
   display: block;
   border-radius: var(--radius-lg);
@@ -1784,15 +1790,22 @@ section {
 }
 
 @media (min-width: 768px) {
+  .presence-video-wrapper {
+    min-height: 700px;
+  }
   .presence-video {
-    min-height: 350px;
+    min-height: 700px;
   }
 }
 
 @media (min-width: 1024px) {
+  .presence-video-wrapper {
+    min-height: 800px;
+    height: 100%;
+  }
   .presence-video {
-    min-height: 400px;
-    max-height: 500px;
+    min-height: 800px;
+    height: 100%;
   }
 }
 

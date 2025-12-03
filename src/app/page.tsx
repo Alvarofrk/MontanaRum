@@ -234,21 +234,25 @@ const presenceSites = [
     country: "Caribe",
     type: "Destilería Principal",
     detail: "Donde nace cada gota. Centro de operaciones y laboratorio de blends desde 2012.",
+    image: "/destileria.jpeg",
   },
   {
     country: "Reino Unido",
     type: "Influencia & Estándares",
     detail: "Supervisión de calidad y protocolos de maduración bajo la escuela británica.",
+    image: "/estandares.jpeg",
   },
   {
     country: "Latinoamérica",
     type: "Franquicias",
     detail: "Sedes administrativas y comerciales expandiendo la experiencia Montana.",
+    image: "/franquicia.jpeg",
   },
   {
     country: "Europa",
     type: "Distribución",
     detail: "Operaciones de exportación y alianzas estratégicas con bares premium.",
+    image: "/distribucion.jpeg",
   },
 ];
 
@@ -469,7 +473,7 @@ export default function Home() {
               </div>
               <p className="hero__subtitle">
                 Un blend premium que une la elegancia con la actitud. 
-                Ron de carácter refinado y esencia urbana, creado para 
+                Ron de carácter refinado y esencia única, creado para 
                 quienes dejan huella con su estilo y disfrutan cada momento sin límites.
               </p>
               <div className="hero__actions">
@@ -827,10 +831,34 @@ export default function Home() {
                     key={site.country}
                     data-animate
                     data-delay={index + 1}
+                    style={{ display: "flex", flexDirection: "column", height: "100%" }}
                   >
-                    <span className="presence-card__type">{site.type}</span>
-                    <h3>{site.country}</h3>
-                    <p>{site.detail}</p>
+                    <div style={{ flex: "1 1 auto", minHeight: "120px" }}>
+                      <span className="presence-card__type">{site.type}</span>
+                      <h3>{site.country}</h3>
+                      <p>{site.detail}</p>
+                    </div>
+                    {site.image && (
+                      <div className="presence-card__image" style={{ 
+                        width: "100%", 
+                        height: "250px", 
+                        marginTop: "auto",
+                        borderRadius: "8px",
+                        overflow: "hidden",
+                        position: "relative",
+                        flexShrink: 0
+                      }}>
+                        <Image
+                          src={site.image}
+                          alt={`${site.country} - ${site.type}`}
+                          fill
+                          style={{ 
+                            objectFit: "cover",
+                            borderRadius: "8px"
+                          }}
+                        />
+                      </div>
+                    )}
                   </article>
                 ))}
               </div>
