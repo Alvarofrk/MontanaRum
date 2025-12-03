@@ -234,25 +234,21 @@ const presenceSites = [
     country: "Caribe",
     type: "Destilería Principal",
     detail: "Donde nace cada gota. Centro de operaciones y laboratorio de blends desde 2012.",
-    image: "/destileria.jpeg",
   },
   {
     country: "Reino Unido",
     type: "Influencia & Estándares",
     detail: "Supervisión de calidad y protocolos de maduración bajo la escuela británica.",
-    image: "/estandares.jpeg",
   },
   {
     country: "Latinoamérica",
     type: "Franquicias",
     detail: "Sedes administrativas y comerciales expandiendo la experiencia Montana.",
-    image: "/franquicia.jpeg",
   },
   {
     country: "Europa",
     type: "Distribución",
     detail: "Operaciones de exportación y alianzas estratégicas con bares premium.",
-    image: "/distribucion.jpeg",
   },
 ];
 
