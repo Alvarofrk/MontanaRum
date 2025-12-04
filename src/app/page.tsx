@@ -84,6 +84,47 @@ function AnimatedNumber({ value, label }: { value: string; label: string }) {
   );
 }
 
+// Componente para rotar imágenes
+function RotatingImages({ images, alt }: { images: string[]; alt: string }) {
+  const [currentIndex, setCurrentIndex] = useState(0);
+
+  useEffect(() => {
+    if (images.length <= 1) return;
+
+    const interval = setInterval(() => {
+      setCurrentIndex((prev) => (prev + 1) % images.length);
+    }, 3000); // Cambia cada 3 segundos
+
+    return () => clearInterval(interval);
+  }, [images.length]);
+
+  return (
+    <div style={{ 
+      width: "100%", 
+      height: "250px", 
+      position: "relative",
+      borderRadius: "8px",
+      overflow: "hidden"
+    }}>
+      {images.map((image, index) => (
+        <Image
+          key={image}
+          src={image}
+          alt={`${alt} - ${index + 1}`}
+          fill
+          style={{ 
+            objectFit: "cover",
+            borderRadius: "8px",
+            opacity: index === currentIndex ? 1 : 0,
+            transition: "opacity 0.8s ease-in-out",
+            position: "absolute"
+          }}
+        />
+      ))}
+    </div>
+  );
+}
+
 // Componente VideoSlider para alternar videos
 function VideoSlider() {
   const [activeVideo, setActiveVideo] = useState(0);
@@ -234,26 +275,27 @@ const presenceSites = [
     country: "Caribe",
     type: "Destilería Principal",
     detail: "Donde nace cada gota. Centro de operaciones y laboratorio de blends desde 2012.",
-    image: "/destileria.jpeg",
+    image: "/destileria.jpeg", 
   },
   {
     country: "Reino Unido",
     type: "Influencia & Estándares",
     detail: "Supervisión de calidad y protocolos de maduración bajo la escuela británica.",
     image: "/estandares.jpeg",
+    images: ["/influencias1.jpeg", "/influencias2.jpeg"], // Array de imágenes para rotación
   },
   {
     country: "Latinoamérica",
     type: "Franquicias",
     detail: "Sedes administrativas y comerciales expandiendo la experiencia Montana.",
-    image: "/franquicia.jpeg",
+    image: "/franquicia.jpeg", 
   },
   {
     country: "Europa",
     type: "Distribución",
     detail: "Operaciones de exportación y alianzas estratégicas con bares premium.",
     image: "/distribucion.jpeg",
-  },
+  }, 
 ];
 
 const statsData = [
@@ -838,7 +880,18 @@ export default function Home() {
                       <h3>{site.country}</h3>
                       <p>{site.detail}</p>
                     </div>
-                    {site.image && (
+                    {site.images && site.images.length > 0 ? (
+                      <div style={{ 
+                        width: "100%", 
+                        marginTop: "auto",
+                        flexShrink: 0
+                      }}>
+                        <RotatingImages 
+                          images={site.images} 
+                          alt={`${site.country} - ${site.type}`}
+                        />
+                      </div>
+                    ) : site.image ? (
                       <div className="presence-card__image" style={{ 
                         width: "100%", 
                         height: "250px", 
@@ -858,7 +911,7 @@ export default function Home() {
                           }}
                         />
                       </div>
-                    )}
+                    ) : null}
                   </article>
                 ))}
               </div>
