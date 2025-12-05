@@ -1,0 +1,22 @@
+{
+  "name": "Montana Rum",
+  "short_name": "Montana Rum",
+  "description": "Ron premium del Caribe con influencia británica",
+  "icons": [
+    {
+      "src": "/logo1.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo1.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#ff0008",
+  "background_color": "#050505",
+  "display": "standalone",
+  "start_url": "/"
+}
+

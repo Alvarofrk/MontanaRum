@@ -55,10 +55,13 @@ export const metadata: Metadata = {
   category: "Bebidas Alcohólicas Premium",
   icons: {
     icon: [
-      { url: "/logo1.png", type: "image/png" },
+      { url: "/logo1.png", type: "image/png", sizes: "32x32" },
+      { url: "/logo1.png", type: "image/png", sizes: "16x16" },
+      { url: "/icon.png", type: "image/png", sizes: "192x192" },
+      { url: "/icon.png", type: "image/png", sizes: "512x512" },
     ],
     shortcut: "/logo1.png",
-    apple: "/logo1.png",
+    apple: "/apple-icon.png",
   },
   openGraph: {
     title: "Montana Rum | Ron Montana | Ron del Caribe Premium",
@@ -95,10 +98,13 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "/",
+    canonical: "https://ronmontanaoficial.site",
   },
   verification: {
-    google: undefined, // Agregar cuando tengas el código de verificación
+    google: undefined, // Agregar cuando tengas el código de verificación de Google Search Console
+  },
+  other: {
+    'google-site-verification': '', // Agregar código de verificación aquí
   },
 };
 
@@ -160,6 +166,12 @@ export default function RootLayout({
 
   return (
     <html lang="es">
+      <head>
+        <link rel="icon" type="image/png" sizes="32x32" href="/logo1.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/logo1.png" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon.png" />
+        <link rel="manifest" href="/site.webmanifest" />
+      </head>
       <body className={`${spaceGrotesk.variable} ${bebasNeue.variable}`}>
         <script
           type="application/ld+json"
