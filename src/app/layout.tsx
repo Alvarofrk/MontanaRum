@@ -176,18 +176,7 @@ export default function RootLayout({
     {
       "@context": "https://schema.org",
       "@type": "Product",
-      "offers": {
-        "@type": "Offer",
-        "availability": "https://schema.org/InStock",
-        "price": "60",
-        "priceCurrency": "PEN",
-        "priceValidUntil": getPriceValidUntil(),
-        "url": "https://ronmontanaoficial.site#contacto",
-        "seller": {
-          "@type": "Organization",
-          "name": "Montana Rum"
-        }
-      },
+      "name": "Montana Rum 3 Años",
       "alternateName": "Ron Montana 3 Años",
       "brand": {
         "@type": "Brand",
@@ -244,18 +233,7 @@ export default function RootLayout({
     {
       "@context": "https://schema.org",
       "@type": "Product",
-      "offers": {
-        "@type": "Offer",
-        "availability": "https://schema.org/InStock",
-        "price": "80",
-        "priceCurrency": "PEN",
-        "priceValidUntil": getPriceValidUntil(),
-        "url": "https://ronmontanaoficial.site#contacto",
-        "seller": {
-          "@type": "Organization",
-          "name": "Montana Rum"
-        }
-      },
+      "name": "Montana Rum 4 Años",
       "alternateName": "Ron Montana 4 Años",
       "brand": {
         "@type": "Brand",
@@ -312,18 +290,7 @@ export default function RootLayout({
     {
       "@context": "https://schema.org",
       "@type": "Product",
-      "offers": {
-        "@type": "Offer",
-        "availability": "https://schema.org/InStock",
-        "price": "90",
-        "priceCurrency": "PEN",
-        "priceValidUntil": getPriceValidUntil(),
-        "url": "https://ronmontanaoficial.site#contacto",
-        "seller": {
-          "@type": "Organization",
-          "name": "Montana Rum"
-        }
-      },
+      "name": "Montana Rum 5 Años",
       "alternateName": "Ron Montana 5 Años",
       "brand": {
         "@type": "Brand",

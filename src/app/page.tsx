@@ -830,7 +830,7 @@ export default function Home() {
               
               {/* Slogan Centro */}
               <blockquote className="slogan">
-                ENCIENDE LA NOCHE CON <span className="accent neon-subtle">MONTANA</span>!
+                ENCIENDE LA NOCHE CON <span className="accent neon-subtle">RON MONTANA</span>!
               </blockquote>
               
               {/* Pasarela Derecha */}
@@ -940,7 +940,7 @@ export default function Home() {
           <div className="container">
             <div className="section-header center" data-animate>
               <span className="eyebrow">Síguenos</span>
-              <h2>Conecta con Montana</h2>
+              <h2>Conecta con Ron Montana</h2>
               <p>
                 Únete a nuestra comunidad y descubre contenido exclusivo, 
                 eventos y experiencias detrás de escena.
