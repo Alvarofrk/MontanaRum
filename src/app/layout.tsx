@@ -101,10 +101,7 @@ export const metadata: Metadata = {
     canonical: "https://ronmontanaoficial.site",
   },
   verification: {
-    google: undefined, // Agregar cuando tengas el código de verificación de Google Search Console
-  },
-  other: {
-    'google-site-verification': '', // Agregar código de verificación aquí
+    google: 'googledce18b97fe75bca4',
   },
 };
 
