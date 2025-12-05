@@ -430,7 +430,7 @@ export default function Home() {
           <a className="brand" href="#hero" aria-label="Inicio">
             <Image
               src="/logo2.png"
-              alt="Montana Rum"
+              alt="Montana Rum - Logo Ron premium del Caribe"
               width={100}
               height={40}
               priority
@@ -533,6 +533,8 @@ export default function Home() {
                   muted
                   loop
                   playsInline
+                  title="Montana Rum - Video promocional"
+                  aria-label="Video promocional de Montana Rum"
                 >
                   <source src="/presentacion2.mp4" type="video/mp4" />
                 </video>
@@ -626,6 +628,8 @@ export default function Home() {
                   muted
                   loop
                   playsInline
+                  title="Montana Rum - Historia y origen"
+                  aria-label="Video sobre la historia de Montana Rum"
                 >
                   <source src="/presentacion.mp4" type="video/mp4" />
                 </video>
@@ -642,16 +646,16 @@ export default function Home() {
               <div className="slogan-pasarela-vertical">
                 <div className="slogan-pasarela-vertical__track">
                   <div className="slogan-pasarela-vertical__slide">
-                    <Image src="/diviertete1.JPEG" alt="Montana Rum" width={200} height={300} />
+                    <Image src="/diviertete1.JPEG" alt="Montana Rum - Ron premium del Caribe disfrutando" width={200} height={300} />
                   </div>
                   <div className="slogan-pasarela-vertical__slide">
-                    <Image src="/diviertete2.JPEG" alt="Montana Rum" width={200} height={300} />
+                    <Image src="/diviertete2.JPEG" alt="Montana Rum - Experiencia premium de ron caribeño" width={200} height={300} />
                   </div>
                   <div className="slogan-pasarela-vertical__slide">
-                    <Image src="/diviertete1.JPEG" alt="Montana Rum" width={200} height={300} />
+                    <Image src="/diviertete1.JPEG" alt="Montana Rum - Ron premium del Caribe disfrutando" width={200} height={300} />
                   </div>
                   <div className="slogan-pasarela-vertical__slide">
-                    <Image src="/diviertete2.JPEG" alt="Montana Rum" width={200} height={300} />
+                    <Image src="/diviertete2.JPEG" alt="Montana Rum - Experiencia premium de ron caribeño" width={200} height={300} />
                   </div>
                 </div>
               </div>
@@ -665,16 +669,16 @@ export default function Home() {
               <div className="slogan-pasarela-vertical">
                 <div className="slogan-pasarela-vertical__track">
                   <div className="slogan-pasarela-vertical__slide">
-                    <Image src="/diviertete1.JPEG" alt="Montana Rum" width={200} height={300} />
+                    <Image src="/diviertete1.JPEG" alt="Montana Rum - Ron premium del Caribe disfrutando" width={200} height={300} />
                   </div>
                   <div className="slogan-pasarela-vertical__slide">
-                    <Image src="/diviertete2.JPEG" alt="Montana Rum" width={200} height={300} />
+                    <Image src="/diviertete2.JPEG" alt="Montana Rum - Experiencia premium de ron caribeño" width={200} height={300} />
                   </div>
                   <div className="slogan-pasarela-vertical__slide">
-                    <Image src="/diviertete1.JPEG" alt="Montana Rum" width={200} height={300} />
+                    <Image src="/diviertete1.JPEG" alt="Montana Rum - Ron premium del Caribe disfrutando" width={200} height={300} />
                   </div>
                   <div className="slogan-pasarela-vertical__slide">
-                    <Image src="/diviertete2.JPEG" alt="Montana Rum" width={200} height={300} />
+                    <Image src="/diviertete2.JPEG" alt="Montana Rum - Experiencia premium de ron caribeño" width={200} height={300} />
                   </div>
                 </div>
               </div>
@@ -810,16 +814,16 @@ export default function Home() {
               <div className="slogan-pasarela-vertical">
                 <div className="slogan-pasarela-vertical__track">
                   <div className="slogan-pasarela-vertical__slide">
-                    <Image src="/botellita.jpg" alt="Montana Rum" width={200} height={300} />
+                    <Image src="/botellita.jpg" alt="Botella Montana Rum - Ron premium del Caribe" width={200} height={300} />
                   </div>
                   <div className="slogan-pasarela-vertical__slide">
-                    <Image src="/botellita2.jpg" alt="Montana Rum" width={200} height={300} />
+                    <Image src="/botellita2.jpg" alt="Montana Rum botella - Ron Montana premium" width={200} height={300} />
                   </div>
                   <div className="slogan-pasarela-vertical__slide">
-                    <Image src="/botellita.jpg" alt="Montana Rum" width={200} height={300} />
+                    <Image src="/botellita.jpg" alt="Botella Montana Rum - Ron premium del Caribe" width={200} height={300} />
                   </div>
                   <div className="slogan-pasarela-vertical__slide">
-                    <Image src="/botellita2.jpg" alt="Montana Rum" width={200} height={300} />
+                    <Image src="/botellita2.jpg" alt="Montana Rum botella - Ron Montana premium" width={200} height={300} />
                   </div>
                 </div>
               </div>
@@ -833,16 +837,16 @@ export default function Home() {
               <div className="slogan-pasarela-vertical">
                 <div className="slogan-pasarela-vertical__track">
                   <div className="slogan-pasarela-vertical__slide">
-                    <Image src="/botellita.jpg" alt="Montana Rum" width={200} height={300} />
+                    <Image src="/botellita.jpg" alt="Botella Montana Rum - Ron premium del Caribe" width={200} height={300} />
                   </div>
                   <div className="slogan-pasarela-vertical__slide">
-                    <Image src="/botellita2.jpg" alt="Montana Rum" width={200} height={300} />
+                    <Image src="/botellita2.jpg" alt="Montana Rum botella - Ron Montana premium" width={200} height={300} />
                   </div>
                   <div className="slogan-pasarela-vertical__slide">
-                    <Image src="/botellita.jpg" alt="Montana Rum" width={200} height={300} />
+                    <Image src="/botellita.jpg" alt="Botella Montana Rum - Ron premium del Caribe" width={200} height={300} />
                   </div>
                   <div className="slogan-pasarela-vertical__slide">
-                    <Image src="/botellita2.jpg" alt="Montana Rum" width={200} height={300} />
+                    <Image src="/botellita2.jpg" alt="Montana Rum botella - Ron Montana premium" width={200} height={300} />
                   </div>
                 </div>
               </div>
@@ -921,6 +925,8 @@ export default function Home() {
                   muted
                   loop
                   playsInline
+                  title="Montana Rum - Presencia global"
+                  aria-label="Video sobre la presencia global de Montana Rum"
                 >
                   <source src="/global.mp4" type="video/mp4" />
                 </video>
@@ -1111,7 +1117,7 @@ export default function Home() {
         <div className="container">
           <div className="site-footer__inner">
             <div className="site-footer__brand">
-              <Image src="/logo2.png" alt="Montana Rum" width={120} height={60} />
+              <Image src="/logo2.png" alt="Montana Rum - Logo Ron premium del Caribe" width={120} height={60} />
               <p>Ron Montana premium del Caribe con influencia británica. Bebe con responsabilidad.</p>
               <div className="footer-social">
                 {socialLinks.map((social) => (
