@@ -515,7 +515,7 @@ export default function Home() {
               </div>
               <p className="hero__subtitle">
                 Un blend premium que une la elegancia con la actitud. 
-                Ron de carácter refinado y esencia única, creado para 
+                Ron Montana de carácter refinado y esencia urbana, creado para 
                 quienes dejan huella con su estilo y disfrutan cada momento sin límites.
               </p>
               <div className="hero__actions">
@@ -613,7 +613,7 @@ export default function Home() {
                 <p>
                   Montana Rum es el resultado de mezclar rones excepcionales de 
                   diversas islas caribeñas —Barbados, Trinidad, Jamaica y más— 
-                  en nuestras filiales de producción. Cada botella cuenta la 
+                  en nuestras filiales de producción. Cada botella de ron Montana cuenta la 
                   historia de un proceso artesanal que combina tradición tropical 
                   con precisión europea.
                 </p>
@@ -699,10 +699,10 @@ export default function Home() {
             <div className="section-header center" data-animate>
               <span className="eyebrow">La Colección</span>
               <h2 className="neon-title-glow">Tres expresiones, infinitas posibilidades</h2>
-              <p>
-                Cada botella de Montana Rum representa años de maduración, 
-                blends cuidadosamente seleccionados y el carácter único del Caribe.
-              </p>
+                <p>
+                  Cada botella de ron Montana representa años de maduración, 
+                  blends cuidadosamente seleccionados y el carácter único del Caribe.
+                </p>
             </div>
 
             <div className="collection-carousel-wrapper">
@@ -859,10 +859,10 @@ export default function Home() {
             <div className="section-header center" data-animate>
               <span className="eyebrow">Presencia Global</span>
               <h2>Del Caribe al mundo</h2>
-              <p>
-                Desde nuestra destilería hasta sedes en múltiples continentes, 
-                Montana Rum conecta culturas a través del sabor.
-              </p>
+                <p>
+                  Desde nuestra destilería hasta sedes en múltiples continentes, 
+                  el ron Montana conecta culturas a través del sabor.
+                </p>
             </div>
 
             <div className="presence-layout">
@@ -1039,7 +1039,7 @@ export default function Home() {
           <div className="site-footer__inner">
             <div className="site-footer__brand">
               <Image src="/logo2.png" alt="Montana Rum" width={120} height={60} />
-              <p>Ron premium del Caribe con influencia británica. Bebe con responsabilidad.</p>
+              <p>Ron Montana premium del Caribe con influencia británica. Bebe con responsabilidad.</p>
               <div className="footer-social">
                 {socialLinks.map((social) => (
                   <a

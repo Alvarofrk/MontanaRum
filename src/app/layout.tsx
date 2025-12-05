@@ -15,12 +15,14 @@ const bebasNeue = Bebas_Neue({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://ronmontanaoficial.site"),
   title: "Montana Rum | Ron Montana | Ron del Caribe Premium",
   description:
     "Montana Rum - Ron premium del Caribe. Ron Montana con influencia británica. Descubre nuestro ron del Caribe, ron caribeño premium desde 2012. Ron artesanal de Barbados, Trinidad y Jamaica.",
   keywords: [
     "Montana Rum",
     "Ron Montana",
+    "ron montana",
     "Ron del Caribe",
     "Ron Caribe",
     "Ron premium",
@@ -32,6 +34,9 @@ export const metadata: Metadata = {
     "Montana Rum 3 años",
     "Montana Rum 4 años",
     "Montana Rum 5 años",
+    "Ron Montana 3 años",
+    "Ron Montana 4 años",
+    "Ron Montana 5 años",
     "Ron de calidad",
     "Ron para cócteles",
     "Cócteles premium",
@@ -41,6 +46,8 @@ export const metadata: Metadata = {
     "Ron exportación",
     "Ron destilería",
     "Ron franquicia",
+    "ron montana oficial",
+    "montana rum oficial",
   ],
   authors: [{ name: "Montana Rum" }],
   creator: "Montana Rum",
@@ -105,8 +112,8 @@ export default function RootLayout({
     "@type": "Brand",
     "name": "Montana Rum",
     "description": "Ron premium del Caribe con influencia británica. Ron Montana desde 2012.",
-    "url": "https://montanarum.com",
-    "logo": "https://montanarum.com/logo1.png",
+    "url": "https://ronmontanaoficial.site",
+    "logo": "https://ronmontanaoficial.site/logo1.png",
     "sameAs": [
       "https://www.instagram.com/montanarum",
       "https://www.facebook.com/montanarum",
