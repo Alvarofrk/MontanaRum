@@ -115,8 +115,8 @@ export default function RootLayout({
     "url": "https://ronmontanaoficial.site",
     "logo": "https://ronmontanaoficial.site/logo1.png",
     "sameAs": [
-      "https://www.instagram.com/montanarum",
-      "https://www.facebook.com/montanarum",
+      "https://www.instagram.com/ronmontana.pe",
+      "https://www.tiktok.com/@montanarum",
     ],
     "foundingDate": "2012",
     "knowsAbout": [
