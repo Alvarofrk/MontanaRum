@@ -1054,18 +1054,8 @@ export default function Home() {
                       montanarum2025@gmail.com
                     </a>
                   </div>
-                  <div className="contact-item">
-                    <span className="contact-label">WhatsApp</span>
-                    <a href="https://wa.me/51999999999" className="contact-value" target="_blank" rel="noopener noreferrer">
-                      +51 999 999 999
-                    </a>
-                  </div>
-                  <div className="contact-item">
-                    <span className="contact-label">Ubicación</span>
-                    <span className="contact-value">
-                      Perú
-                    </span>
-                  </div>
+                  
+                  
                 </div>
               </div>
               <div className="contact-form-wrapper" data-animate data-delay="2">
