@@ -388,6 +388,42 @@ export default function RootLayout({
         "url": "https://ronmontanaoficial.site/pasarela2.jpeg",
         "caption": "Montana Rum Experience - Ron del Caribe",
         "name": "Montana Rum Experience"
+      },
+      {
+        "@type": "ImageObject",
+        "url": "https://ronmontanaoficial.site/galeria1.PNG",
+        "caption": "Galería Ron Montana 1 - Experiencia nocturna",
+        "name": "Galería Ron Montana 1"
+      },
+      {
+        "@type": "ImageObject",
+        "url": "https://ronmontanaoficial.site/galeria2.PNG",
+        "caption": "Galería Ron Montana 2 - Ambiente premium",
+        "name": "Galería Ron Montana 2"
+      },
+      {
+        "@type": "ImageObject",
+        "url": "https://ronmontanaoficial.site/galeria3.PNG",
+        "caption": "Galería Ron Montana 3 - Detalle de botella",
+        "name": "Galería Ron Montana 3"
+      },
+      {
+        "@type": "ImageObject",
+        "url": "https://ronmontanaoficial.site/galeria4.PNG",
+        "caption": "Galería Ron Montana 4 - Noche Montana Rum",
+        "name": "Galería Ron Montana 4"
+      },
+      {
+        "@type": "ImageObject",
+        "url": "https://ronmontanaoficial.site/galeria5.PNG",
+        "caption": "Galería Ron Montana 5 - Experiencia en barra",
+        "name": "Galería Ron Montana 5"
+      },
+      {
+        "@type": "ImageObject",
+        "url": "https://ronmontanaoficial.site/galeria6.PNG",
+        "caption": "Galería Ron Montana 6 - Detalle del producto",
+        "name": "Galería Ron Montana 6"
       }
     ]
   };

@@ -854,6 +854,39 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Galería */}
+        <section id="galeria" className="gallery-section">
+          <div className="container">
+            <div className="section-header center" data-animate>
+              <span className="eyebrow">Galería</span>
+              <h2>Momentos Montana</h2>
+              <p>
+                Una selección de imágenes que capturan la esencia de Ron Montana en acción.
+              </p>
+            </div>
+
+            <div className="gallery-grid" data-animate data-delay="2">
+              {[
+                "/galeria1.PNG",
+                "/galeria2.PNG",
+                "/galeria3.PNG",
+                "/galeria4.PNG",
+                "/galeria5.PNG",
+                "/galeria6.PNG",
+              ].map((src, index) => (
+                <div className="gallery-grid__item" key={src}>
+                  <Image
+                    src={src}
+                    alt={`Galería Ron Montana ${index + 1}`}
+                    width={400}
+                    height={250}
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* Presencia Global */}
         <section id="presencia">
           <div className="container">
