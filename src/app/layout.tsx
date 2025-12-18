@@ -435,7 +435,8 @@ export default function RootLayout({
     "name": "Montana Rum - Presentación",
     "description": "Video promocional de Montana Rum - Ron premium del Caribe con influencia británica",
     "thumbnailUrl": "https://ronmontanaoficial.site/logo1.png",
-    "uploadDate": "2024-01-01",
+    // Formato completo con fecha, hora y zona horaria para evitar warnings
+    "uploadDate": "2024-01-01T00:00:00+00:00",
     "duration": "PT30S",
     "contentUrl": "https://ronmontanaoficial.site/presentacion.mp4",
     "embedUrl": "https://ronmontanaoficial.site",
