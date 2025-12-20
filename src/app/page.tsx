@@ -610,7 +610,7 @@ export default function Home() {
                   estándares de la escuela británica.
                 </p>
                 <p>
-                  Montana Rum es el resultado de mezclar rones excepcionales de 
+                  Ron Montana es el resultado de mezclar rones excepcionales de 
                   diversas islas caribeñas —Barbados, Trinidad, Jamaica y más— 
                   en nuestras filiales de producción. Cada botella de ron Montana cuenta la 
                   historia de un proceso artesanal que combina tradición tropical 
