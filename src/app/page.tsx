@@ -99,9 +99,9 @@ function RotatingImages({ images, alt }: { images: string[]; alt: string }) {
   }, [images.length]);
 
   return (
-    <div style={{ 
-      width: "100%", 
-      height: "250px", 
+    <div style={{
+      width: "100%",
+      height: "250px",
       position: "relative",
       borderRadius: "8px",
       overflow: "hidden"
@@ -112,7 +112,7 @@ function RotatingImages({ images, alt }: { images: string[]; alt: string }) {
           src={image}
           alt={`${alt} - ${index + 1}`}
           fill
-          style={{ 
+          style={{
             objectFit: "cover",
             borderRadius: "8px",
             opacity: index === currentIndex ? 1 : 0,
@@ -181,7 +181,7 @@ function VideoSlider() {
   };
 
   return (
-    <div 
+    <div
       className="hero__video-slider"
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
@@ -275,7 +275,7 @@ const presenceSites = [
     country: "Caribe",
     type: "Destilería Principal",
     detail: "Donde nace cada gota. Centro de operaciones y laboratorio de blends desde 2012.",
-    image: "/desti.jpeg", 
+    image: "/desti.jpeg",
   },
   {
     country: "Reino Unido",
@@ -288,14 +288,14 @@ const presenceSites = [
     country: "Latinoamérica",
     type: "Franquicias",
     detail: "Sedes administrativas y comerciales expandiendo la experiencia Montana.",
-    image: "/franqui.jpeg", 
+    image: "/franqui.jpeg",
   },
   {
     country: "Europa",
     type: "Distribución",
     detail: "Operaciones de exportación y alianzas estratégicas con bares premium.",
     image: "/distri.jpeg",
-  }, 
+  },
 ];
 
 const statsData = [
@@ -511,8 +511,8 @@ export default function Home() {
                 <span className="hashtag-title">#GANSTERPARTY</span>
               </div>
               <p className="hero__subtitle">
-                Un blend premium que une la elegancia con la actitud. 
-                Ron Montana de carácter refinado y esencia urbana, creado para 
+                Un blend premium que une la elegancia con la actitud.
+                Ron Montana de carácter refinado y esencia urbana, creado para
                 quienes dejan huella con su estilo y disfrutan cada momento sin límites.
               </p>
               <div className="hero__actions">
@@ -605,19 +605,19 @@ export default function Home() {
                 <span className="eyebrow">Nuestra Historia</span>
                 <h2>Donde el Caribe se encuentra con la tradición británica</h2>
                 <p className="lead">
-                  En 2012, nació una visión: crear un ron que capturara la esencia 
-                  de las mejores islas del Caribe, refinado bajo los más altos 
+                  En 2012, nació una visión: crear un ron que capturara la esencia
+                  de las mejores islas del Caribe, refinado bajo los más altos
                   estándares de la escuela británica.
                 </p>
                 <p>
-                  Ron Montana es el resultado de mezclar rones excepcionales de 
-                  diversas islas caribeñas —Barbados, Trinidad, Jamaica y más— 
-                  en nuestras filiales de producción. Cada botella de ron Montana cuenta la 
-                  historia de un proceso artesanal que combina tradición tropical 
+                  Ron Montana es el resultado de mezclar rones excepcionales de
+                  diversas islas caribeñas —Barbados, Trinidad, Jamaica y más—
+                  en nuestras filiales de producción. Cada botella de ron Montana cuenta la
+                  historia de un proceso artesanal que combina tradición tropical
                   con precisión europea.
                 </p>
                 <p>
-                  Hoy, con sedes administrativas y franquicias en varios países, 
+                  Hoy, con sedes administrativas y franquicias en varios países,
                   llevamos el espíritu del Caribe a cada rincón del mundo.
                 </p>
               </div>
@@ -659,12 +659,12 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-              
+
               {/* Slogan Centro */}
               <blockquote className="slogan">
                 Rebeldía pura, sé parte de <span className="accent neon-subtle">Montana</span>
               </blockquote>
-              
+
               {/* Pasarela Derecha */}
               <div className="slogan-pasarela-vertical">
                 <div className="slogan-pasarela-vertical__track">
@@ -695,15 +695,15 @@ export default function Home() {
             <div className="neon-ray ray-3"></div>
             <div className="neon-ray ray-4"></div>
           </div>
-          
+
           <div className="container">
             <div className="section-header center" data-animate>
               <span className="eyebrow">La Colección</span>
               <h2 className="neon-title-glow">Tres expresiones, infinitas posibilidades</h2>
-                <p>
-                  Cada botella de ron Montana representa años de maduración, 
-                  blends cuidadosamente seleccionados y el carácter único del Caribe.
-                </p>
+              <p>
+                Cada botella de ron Montana representa años de maduración,
+                blends cuidadosamente seleccionados y el carácter único del Caribe.
+              </p>
             </div>
 
             <div className="collection-carousel-wrapper">
@@ -827,12 +827,12 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-              
+
               {/* Slogan Centro */}
               <blockquote className="slogan">
                 ENCIENDE LA NOCHE CON <span className="accent neon-subtle">RON MONTANA</span>!
               </blockquote>
-              
+
               {/* Pasarela Derecha */}
               <div className="slogan-pasarela-vertical">
                 <div className="slogan-pasarela-vertical__track">
@@ -893,10 +893,10 @@ export default function Home() {
             <div className="section-header center" data-animate>
               <span className="eyebrow">Presencia Global</span>
               <h2>Del Caribe al mundo</h2>
-                <p>
-                  Desde nuestra destilería hasta sedes en múltiples continentes, 
-                  el ron Montana conecta culturas a través del sabor.
-                </p>
+              <p>
+                Desde nuestra destilería hasta sedes en múltiples continentes,
+                el ron Montana conecta culturas a través del sabor.
+              </p>
             </div>
 
             <div className="presence-layout">
@@ -915,20 +915,20 @@ export default function Home() {
                       <p>{site.detail}</p>
                     </div>
                     {site.images && site.images.length > 0 ? (
-                      <div style={{ 
-                        width: "100%", 
+                      <div style={{
+                        width: "100%",
                         marginTop: "auto",
                         flexShrink: 0
                       }}>
-                        <RotatingImages 
-                          images={site.images} 
+                        <RotatingImages
+                          images={site.images}
                           alt={`${site.country} - ${site.type}`}
                         />
                       </div>
                     ) : site.image ? (
-                      <div className="presence-card__image" style={{ 
-                        width: "100%", 
-                        height: "250px", 
+                      <div className="presence-card__image" style={{
+                        width: "100%",
+                        height: "250px",
                         marginTop: "auto",
                         borderRadius: "8px",
                         overflow: "hidden",
@@ -939,7 +939,7 @@ export default function Home() {
                           src={site.image}
                           alt={`${site.country} - ${site.type}`}
                           fill
-                          style={{ 
+                          style={{
                             objectFit: "cover",
                             borderRadius: "8px"
                           }}
@@ -975,7 +975,7 @@ export default function Home() {
               <span className="eyebrow">Síguenos</span>
               <h2>Conecta con Ron Montana</h2>
               <p>
-                Únete a nuestra comunidad y descubre contenido exclusivo, 
+                Únete a nuestra comunidad y descubre contenido exclusivo,
                 eventos y experiencias detrás de escena.
               </p>
             </div>
@@ -985,7 +985,7 @@ export default function Home() {
                 <div className="social-embed-header">
                   <div className="social-embed-icon instagram-icon">
                     <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
-                      <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                      <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
                     </svg>
                   </div>
                   <div className="social-embed-info">
@@ -1000,7 +1000,7 @@ export default function Home() {
                     height="500"
                     frameBorder="0"
                     scrolling="no"
-                    allowTransparency
+                    allowtransparency="true"
                     style={{ borderRadius: '8px', border: 'none', background: 'transparent' }}
                     title="Instagram Feed"
                   />
@@ -1020,7 +1020,7 @@ export default function Home() {
                 <div className="social-embed-header">
                   <div className="social-embed-icon tiktok-icon">
                     <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
-                      <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                      <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
                     </svg>
                   </div>
                   <div className="social-embed-info">
@@ -1032,7 +1032,7 @@ export default function Home() {
                   <div className="tiktok-preview-content">
                     <div className="tiktok-preview-icon">
                       <svg width="64" height="64" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
                       </svg>
                     </div>
                     <h4>Descubre nuestro contenido</h4>
@@ -1051,7 +1051,7 @@ export default function Home() {
                   <div className="tiktok-preview-overlay">
                     <div className="play-button">
                       <svg width="48" height="48" viewBox="0 0 24 24" fill="white">
-                        <path d="M8 5v14l11-7z"/>
+                        <path d="M8 5v14l11-7z" />
                       </svg>
                     </div>
                   </div>
@@ -1077,7 +1077,7 @@ export default function Home() {
                 <span className="eyebrow">Contacto</span>
                 <h2>¿Listo para la experiencia Montana?</h2>
                 <p className="contact-lead">
-                  Distribuidores, bares, eventos privados o simplemente 
+                  Distribuidores, bares, eventos privados o simplemente
                   quieres saber más. Estamos aquí para ti.
                 </p>
                 <div className="contact-details">
@@ -1087,8 +1087,8 @@ export default function Home() {
                       montanarum2025@gmail.com
                     </a>
                   </div>
-                  
-                  
+
+
                 </div>
               </div>
               <div className="contact-form-wrapper" data-animate data-delay="2">

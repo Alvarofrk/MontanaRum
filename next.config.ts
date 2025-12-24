@@ -2,8 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
-    loader: 'cloudinary',
-    path: 'https://res.cloudinary.com/dnemwrex0/image/upload/',
+    loader: 'custom',
+    loaderFile: './src/image-loader.ts',
     remotePatterns: [
       {
         protocol: "https",
