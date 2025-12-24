@@ -2,7 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
-    unoptimized: true, // Disable optimization to fix Render timeout - images serve directly
+    loader: 'cloudinary',
+    path: 'https://res.cloudinary.com/dnemwrex0/image/upload/',
     remotePatterns: [
       {
         protocol: "https",
