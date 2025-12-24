@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
+    unoptimized: true, // Disable optimization to fix Render timeout - images serve directly
     remotePatterns: [
       {
         protocol: "https",
