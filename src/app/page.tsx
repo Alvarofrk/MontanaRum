@@ -1000,7 +1000,7 @@ export default function Home() {
                     height="500"
                     frameBorder="0"
                     scrolling="no"
-                    allowtransparency="true"
+
                     style={{ borderRadius: '8px', border: 'none', background: 'transparent' }}
                     title="Instagram Feed"
                   />
