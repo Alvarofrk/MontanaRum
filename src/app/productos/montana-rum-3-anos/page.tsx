@@ -28,7 +28,7 @@ export default function MontanaRum3Anos() {
     },
     "description": "Montana Rum 3 Años es un blend joven con carácter. Notas de caña fresca, vainilla suave y un toque de roble caribeño. Ron premium del Caribe perfecto para cócteles.",
     "image": [
-      "https://ronmontanaoficial.site/ron3a.png"
+      "https://ronmontana.site/ron3a.png"
     ],
     "category": "Bebidas Alcohólicas Premium",
     "productID": "MONTANA-RUM-3A",
@@ -37,7 +37,7 @@ export default function MontanaRum3Anos() {
       "availability": "https://schema.org/InStock",
       "price": "60",
       "priceCurrency": "PEN",
-      "url": "https://ronmontanaoficial.site/productos/montana-rum-3-anos",
+      "url": "https://ronmontana.site/productos/montana-rum-3-anos",
       "seller": {
         "@type": "Organization",
         "name": "Montana Rum"

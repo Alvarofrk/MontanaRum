@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ronmontanaoficial.site/sitemap.xml
+Sitemap: https://ronmontana.site/sitemap.xml
 
 # Optimización para Google
 User-agent: Googlebot

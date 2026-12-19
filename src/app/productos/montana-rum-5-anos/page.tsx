@@ -28,7 +28,7 @@ export default function MontanaRum5Anos() {
     },
     "description": "Montana Rum 5 Años es nuestra expresión insignia. Complejidad de seis islas del Caribe, refinamiento británico y alma caribeña. El mejor ron Montana para los conocedores más exigentes.",
     "image": [
-      "https://ronmontanaoficial.site/ron5a.png"
+      "https://ronmontana.site/ron5a.png"
     ],
     "category": "Be bidas Alcohólicas Premium",
     "productID": "MONTANA-RUM-5A",
@@ -37,7 +37,7 @@ export default function MontanaRum5Anos() {
       "availability": "https://schema.org/InStock",
       "price": "90",
       "priceCurrency": "PEN",
-      "url": "https://ronmontanaoficial.site/productos/montana-rum-5-anos",
+      "url": "https://ronmontana.site/productos/montana-rum-5-anos",
       "seller": {
         "@type": "Organization",
         "name": "Montana Rum"

@@ -15,7 +15,7 @@ const bebasNeue = Bebas_Neue({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://ronmontanaoficial.site"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://ronmontana.site"),
   title: "Montana Rum | Ron Montana | Ron del Caribe Premium",
   description:
     "Montana Rum - Ron premium del Caribe. Ron Montana con influencia británica. Descubre nuestro ron del Caribe, ron caribeño premium desde 2012. Ron artesanal de Barbados, Trinidad y Jamaica.",
@@ -98,7 +98,7 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://ronmontanaoficial.site",
+    canonical: "https://ronmontana.site",
   },
   verification: {
     google: 'googledce18b97fe75bca4',
@@ -116,9 +116,9 @@ export default function RootLayout({
     "@type": "Organization",
     "name": "Montana Rum",
     "alternateName": ["Ron Montana", "Montana Rum Premium"],
-    "url": "https://ronmontanaoficial.site",
-    "logo": "https://ronmontanaoficial.site/logo1.png",
-    "image": "https://ronmontanaoficial.site/logo1.png",
+    "url": "https://ronmontana.site",
+    "logo": "https://ronmontana.site/logo1.png",
+    "image": "https://ronmontana.site/logo1.png",
     "description": "Montana Rum es un ron premium del Caribe con influencia británica. Ron Montana ensamblado desde 2012 con rones excepcionales de Barbados, Trinidad, Jamaica y otras islas caribeñas.",
     "foundingDate": "2012",
     "founder": {
@@ -159,8 +159,8 @@ export default function RootLayout({
     "name": "Montana Rum",
     "alternateName": "Ron Montana",
     "description": "Montana Rum es una marca de ron premium del Caribe. Ron Montana con influencia británica, creado desde 2012.",
-    "url": "https://ronmontanaoficial.site",
-    "logo": "https://ronmontanaoficial.site/logo1.png",
+    "url": "https://ronmontana.site",
+    "logo": "https://ronmontana.site/logo1.png",
     "slogan": "Enjoy and shine! - Rebeldía pura, sé parte de Montana",
     "foundingDate": "2012"
   };
@@ -184,10 +184,10 @@ export default function RootLayout({
       },
       "description": "Montana Rum 3 Años es un blend joven con carácter. Notas de caña fresca, vainilla suave y un toque de roble caribeño.",
       "image": [
-        "https://ronmontanaoficial.site/ron3a.png",
+        "https://ronmontana.site/ron3a.png",
         {
           "@type": "ImageObject",
-          "url": "https://ronmontanaoficial.site/ron3a.png",
+          "url": "https://ronmontana.site/ron3a.png",
           "caption": "Montana Rum 3 Años - Ron premium del Caribe"
         }
       ],
@@ -200,7 +200,7 @@ export default function RootLayout({
         "price": "60",
         "priceCurrency": "PEN",
         "priceValidUntil": getPriceValidUntil(),
-        "url": "https://ronmontanaoficial.site#contacto",
+        "url": "https://ronmontana.site#contacto",
         "seller": {
           "@type": "Organization",
           "name": "Montana Rum"
@@ -241,10 +241,10 @@ export default function RootLayout({
       },
       "description": "Montana Rum 4 Años con maduración extendida en barricas selectas. Especias cálidas, miel oscura y final persistente.",
       "image": [
-        "https://ronmontanaoficial.site/ron4a.png",
+        "https://ronmontana.site/ron4a.png",
         {
           "@type": "ImageObject",
-          "url": "https://ronmontanaoficial.site/ron4a.png",
+          "url": "https://ronmontana.site/ron4a.png",
           "caption": "Montana Rum 4 Años - Ron premium del Caribe"
         }
       ],
@@ -257,7 +257,7 @@ export default function RootLayout({
         "price": "80",
         "priceCurrency": "PEN",
         "priceValidUntil": getPriceValidUntil(),
-        "url": "https://ronmontanaoficial.site#contacto",
+        "url": "https://ronmontana.site#contacto",
         "seller": {
           "@type": "Organization",
           "name": "Montana Rum"
@@ -298,10 +298,10 @@ export default function RootLayout({
       },
       "description": "Montana Rum 5 Años es nuestra expresión insignia. Complejidad de seis islas, refinamiento británico, alma caribeña.",
       "image": [
-        "https://ronmontanaoficial.site/ron5a.png",
+        "https://ronmontana.site/ron5a.png",
         {
           "@type": "ImageObject",
-          "url": "https://ronmontanaoficial.site/ron5a.png",
+          "url": "https://ronmontana.site/ron5a.png",
           "caption": "Montana Rum 5 Años - Ron premium del Caribe"
         }
       ],
@@ -314,7 +314,7 @@ export default function RootLayout({
         "price": "90",
         "priceCurrency": "PEN",
         "priceValidUntil": getPriceValidUntil(),
-        "url": "https://ronmontanaoficial.site#contacto",
+        "url": "https://ronmontana.site#contacto",
         "seller": {
           "@type": "Organization",
           "name": "Montana Rum"
@@ -355,73 +355,73 @@ export default function RootLayout({
     "image": [
       {
         "@type": "ImageObject",
-        "url": "https://ronmontanaoficial.site/ron3a.png",
+        "url": "https://ronmontana.site/ron3a.png",
         "caption": "Montana Rum 3 Años - Botella de ron premium",
         "name": "Montana Rum 3 Años"
       },
       {
         "@type": "ImageObject",
-        "url": "https://ronmontanaoficial.site/ron4a.png",
+        "url": "https://ronmontana.site/ron4a.png",
         "caption": "Montana Rum 4 Años - Botella de ron premium",
         "name": "Montana Rum 4 Años"
       },
       {
         "@type": "ImageObject",
-        "url": "https://ronmontanaoficial.site/ron5a.png",
+        "url": "https://ronmontana.site/ron5a.png",
         "caption": "Montana Rum 5 Años - Botella de ron premium",
         "name": "Montana Rum 5 Años"
       },
       {
         "@type": "ImageObject",
-        "url": "https://ronmontanaoficial.site/logo1.png",
+        "url": "https://ronmontana.site/logo1.png",
         "caption": "Logo Montana Rum - Ron del Caribe",
         "name": "Montana Rum Logo"
       },
       {
         "@type": "ImageObject",
-        "url": "https://ronmontanaoficial.site/pasarela1.JPEG",
+        "url": "https://ronmontana.site/pasarela1.JPEG",
         "caption": "Montana Rum Lifestyle - Experiencia premium",
         "name": "Montana Rum Lifestyle"
       },
       {
         "@type": "ImageObject",
-        "url": "https://ronmontanaoficial.site/pasarela2.jpeg",
+        "url": "https://ronmontana.site/pasarela2.jpeg",
         "caption": "Montana Rum Experience - Ron del Caribe",
         "name": "Montana Rum Experience"
       },
       {
         "@type": "ImageObject",
-        "url": "https://ronmontanaoficial.site/galeria1.PNG",
+        "url": "https://ronmontana.site/galeria1.PNG",
         "caption": "Galería Ron Montana 1 - Experiencia nocturna",
         "name": "Galería Ron Montana 1"
       },
       {
         "@type": "ImageObject",
-        "url": "https://ronmontanaoficial.site/galeria2.PNG",
+        "url": "https://ronmontana.site/galeria2.PNG",
         "caption": "Galería Ron Montana 2 - Ambiente premium",
         "name": "Galería Ron Montana 2"
       },
       {
         "@type": "ImageObject",
-        "url": "https://ronmontanaoficial.site/galeria3.PNG",
+        "url": "https://ronmontana.site/galeria3.PNG",
         "caption": "Galería Ron Montana 3 - Detalle de botella",
         "name": "Galería Ron Montana 3"
       },
       {
         "@type": "ImageObject",
-        "url": "https://ronmontanaoficial.site/galeria4.PNG",
+        "url": "https://ronmontana.site/galeria4.PNG",
         "caption": "Galería Ron Montana 4 - Noche Montana Rum",
         "name": "Galería Ron Montana 4"
       },
       {
         "@type": "ImageObject",
-        "url": "https://ronmontanaoficial.site/galeria5.PNG",
+        "url": "https://ronmontana.site/galeria5.PNG",
         "caption": "Galería Ron Montana 5 - Experiencia en barra",
         "name": "Galería Ron Montana 5"
       },
       {
         "@type": "ImageObject",
-        "url": "https://ronmontanaoficial.site/galeria6.PNG",
+        "url": "https://ronmontana.site/galeria6.PNG",
         "caption": "Galería Ron Montana 6 - Detalle del producto",
         "name": "Galería Ron Montana 6"
       }
@@ -434,18 +434,18 @@ export default function RootLayout({
     "@type": "VideoObject",
     "name": "Montana Rum - Presentación",
     "description": "Video promocional de Montana Rum - Ron premium del Caribe con influencia británica",
-    "thumbnailUrl": "https://ronmontanaoficial.site/logo1.png",
+    "thumbnailUrl": "https://ronmontana.site/logo1.png",
     // Formato completo con fecha, hora y zona horaria para evitar warnings
     "uploadDate": "2024-01-01T00:00:00+00:00",
     "duration": "PT30S",
-    "contentUrl": "https://ronmontanaoficial.site/presentacion.mp4",
-    "embedUrl": "https://ronmontanaoficial.site",
+    "contentUrl": "https://ronmontana.site/presentacion.mp4",
+    "embedUrl": "https://ronmontana.site",
     "publisher": {
       "@type": "Organization",
       "name": "Montana Rum",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://ronmontanaoficial.site/logo1.png"
+        "url": "https://ronmontana.site/logo1.png"
       }
     }
   };
@@ -484,7 +484,7 @@ export default function RootLayout({
         "name": "¿Dónde puedo comprar Montana Rum en Perú?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Para comprar Montana Rum en Perú, puedes contactarnos a través de montanarum2025@gmail.com o visitar nuestro sitio web ronmontanaoficial.site para más información sobre distribuidores."
+          "text": "Para comprar Montana Rum en Perú, puedes contactarnos a través de montanarum2025@gmail.com o visitar nuestro sitio web ronmontana.site para más información sobre distribuidores."
         }
       },
       {

@@ -28,7 +28,7 @@ export default function MontanaRum4Anos() {
     },
     "description": "Montana Rum 4 Años con maduración extendida en barricas selectas. Especias cálidas, miel oscura y final persistente. Ron premium del Caribe con mayor complejidad.",
     "image": [
-      "https://ronmontanaoficial.site/ron4a.png"
+      "https://ronmontana.site/ron4a.png"
     ],
     "category": "Bebidas Alcohólicas Premium",
     "productID": "MONTANA-RUM-4A",
@@ -37,7 +37,7 @@ export default function MontanaRum4Anos() {
       "availability": "https://schema.org/InStock",
       "price": "80",
       "priceCurrency": "PEN",
-      "url": "https://ronmontanaoficial.site/productos/montana-rum-4-anos",
+      "url": "https://ronmontana.site/productos/montana-rum-4-anos",
       "seller": {
         "@type": "Organization",
         "name": "Montana Rum"
