@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState, useRef } from "react";
+import { ContactForm } from "./ContactForm";
 
 const AGE_STORAGE_KEY = "montanaAgeVerified";
 
@@ -1118,43 +1119,7 @@ export default function Home() {
                 </div>
               </div>
               <div className="contact-form-wrapper" data-animate data-delay="2">
-                <form className="cta-form" onSubmit={(e) => e.preventDefault()}>
-                  <label>
-                    Nombre completo
-                    <input type="text" name="nombre" placeholder="Tu nombre" required />
-                  </label>
-                  <label>
-                    Email
-                    <input type="email" name="email" placeholder="tu@email.com" required />
-                  </label>
-                  <label>
-                    Teléfono
-                    <input type="tel" name="telefono" placeholder="+51 999 999 999" />
-                  </label>
-                  <label>
-                    Interés
-                    <select name="interes" aria-label="Interés">
-                      <option value="">¿Qué te interesa?</option>
-                      <option value="distribucion">Distribución</option>
-                      <option value="bares">Bares & Restaurantes</option>
-                      <option value="eventos">Eventos Privados</option>
-                      <option value="colaboraciones">Colaboraciones</option>
-                      <option value="prensa">Prensa & Media</option>
-                      <option value="otro">Otro</option>
-                    </select>
-                  </label>
-                  <label>
-                    Mensaje
-                    <textarea
-                      name="mensaje"
-                      rows={5}
-                      placeholder="Cuéntanos sobre tu proyecto, evento o consulta..."
-                    />
-                  </label>
-                  <button className="btn btn--primary" type="submit">
-                    Enviar mensaje
-                  </button>
-                </form>
+                <ContactForm />
               </div>
             </div>
           </div>

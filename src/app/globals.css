@@ -2120,9 +2120,21 @@ a.collection-card {
     grid-column: span 2;
   }
   
-  .cta-form button {
+  .cta-form button,
+  .cta-form__status {
     grid-column: span 2;
   }
+}
+
+.cta-form__status p {
+  margin: 0;
+  text-align: left;
+  color: var(--color-text);
+}
+
+.cta-form__status a {
+  color: var(--neon-red);
+  text-decoration: underline;
 }
 
 .cta-form label {
