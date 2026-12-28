@@ -1,78 +1,98 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useState, useRef } from "react";
 
 const AGE_STORAGE_KEY = "montanaAgeVerified";
 
-// Componente Typewriter para el título
-function TypewriterText({ text, className }: { text: string; className?: string }) {
-  const [displayedText, setDisplayedText] = useState("");
-  const [currentIndex, setCurrentIndex] = useState(0);
+// Video fuera de la primera pantalla: no se descarga hasta que está cerca
+function LazyVideo({
+  src,
+  poster,
+  className,
+  title,
+  label,
+}: {
+  src: string;
+  poster: string;
+  className: string;
+  title: string;
+  label: string;
+}) {
+  const ref = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
-    if (currentIndex < text.length) {
-      const timeout = setTimeout(() => {
-        setDisplayedText((prev) => prev + text[currentIndex]);
-        setCurrentIndex((prev) => prev + 1);
-      }, 100);
-      return () => clearTimeout(timeout);
-    }
-  }, [currentIndex, text]);
+    const video = ref.current;
+    if (!video) return;
 
-  return <span className={className}>{displayedText}</span>;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          // Si el navegador impide la reproducción automática, queda el poster
+          video.play().catch(() => {});
+        } else {
+          video.pause();
+        }
+      },
+      { rootMargin: "200px 0px" }
+    );
+
+    observer.observe(video);
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <video
+      ref={ref}
+      className={className}
+      muted
+      loop
+      playsInline
+      preload="none"
+      poster={poster}
+      title={title}
+      aria-label={label}
+    >
+      <source src={src} type="video/mp4" />
+    </video>
+  );
 }
 
-// Componente para números animados
+// Componente para números animados (el HTML inicial ya trae el valor final)
 function AnimatedNumber({ value, label }: { value: string; label: string }) {
-  const [count, setCount] = useState(0);
-  const [isVisible, setIsVisible] = useState(false);
+  const target = parseInt(value.replace(/\D/g, ""), 10);
+  const isAnimated = !isNaN(target) && /[+%]/.test(value);
+  const [count, setCount] = useState(target);
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries[0].isIntersecting && !isVisible) {
-          setIsVisible(true);
-        }
-      },
-      { threshold: 0.5 }
-    );
-
-    if (ref.current) {
-      observer.observe(ref.current);
-    }
-
-    return () => observer.disconnect();
-  }, [isVisible]);
-
-  useEffect(() => {
-    if (!isVisible) return;
-
-    const numericValue = parseInt(value.replace(/\D/g, ""));
-    if (isNaN(numericValue)) {
-      setCount(0);
-      return;
-    }
+    const element = ref.current;
+    if (!element || !isAnimated) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
     const duration = 2000;
     const steps = 60;
-    const increment = numericValue / steps;
-    const stepDuration = duration / steps;
+    let timer: ReturnType<typeof setInterval> | undefined;
 
-    let current = 0;
-    const timer = setInterval(() => {
-      current += increment;
-      if (current >= numericValue) {
-        setCount(numericValue);
-        clearInterval(timer);
-      } else {
-        setCount(Math.floor(current));
-      }
-    }, stepDuration);
+    const observer = new IntersectionObserver((entries) => {
+      if (!entries[0].isIntersecting) return;
+      observer.disconnect();
 
-    return () => clearInterval(timer);
-  }, [isVisible, value]);
+      let step = 0;
+      timer = setInterval(() => {
+        step += 1;
+        setCount(Math.floor((target * step) / steps));
+        if (step >= steps) clearInterval(timer);
+      }, duration / steps);
+    });
+
+    observer.observe(element);
+    return () => {
+      observer.disconnect();
+      clearInterval(timer);
+    };
+  }, [isAnimated, target]);
 
   return (
     <div className="stat-item" ref={ref}>
@@ -232,6 +252,7 @@ const productBottles = [
     description:
       "Blend joven con carácter. Notas de caña fresca, vainilla suave y un toque de roble caribeño.",
     image: "/ron3a.png",
+    url: "/productos/montana-rum-3-anos",
   },
   {
     year: "4 Años",
@@ -239,6 +260,7 @@ const productBottles = [
     description:
       "Maduración extendida en barricas selectas. Especias cálidas, miel oscura y final persistente.",
     image: "/ron4a.png",
+    url: "/productos/montana-rum-4-anos",
   },
   {
     year: "5 Años",
@@ -246,6 +268,7 @@ const productBottles = [
     description:
       "Nuestra expresión insignia. Complejidad de seis islas, refinamiento británico, alma caribeña.",
     image: "/ron5a.png",
+    url: "/productos/montana-rum-5-anos",
   },
 ];
 
@@ -503,7 +526,8 @@ export default function Home() {
             <div className="hero__copy" data-animate>
               <span className="hero__tagline">Caribbean Premium Rum</span>
               <h1 className="hero__title">
-                <TypewriterText text="Enjoy and " />
+                <span className="hero__brand">Ron Montana</span>{" "}
+                <span className="hero__typewriter">Enjoy and</span>{" "}
                 <span className="accent neon-glow">shine!</span>
               </h1>
               <div className="hero__hashtag-title">
@@ -533,6 +557,8 @@ export default function Home() {
                   muted
                   loop
                   playsInline
+                  preload="metadata"
+                  poster="/presentacion2-poster.jpg"
                   title="Montana Rum - Video promocional"
                   aria-label="Video promocional de Montana Rum"
                 >
@@ -622,17 +648,13 @@ export default function Home() {
                 </p>
               </div>
               <div className="origin-visual" data-animate data-delay="2">
-                <video
+                <LazyVideo
                   className="origin-video"
-                  autoPlay
-                  muted
-                  loop
-                  playsInline
+                  src="/presentacion.mp4"
+                  poster="/presentacion-poster.jpg"
                   title="Montana Rum - Historia y origen"
-                  aria-label="Video sobre la historia de Montana Rum"
-                >
-                  <source src="/presentacion.mp4" type="video/mp4" />
-                </video>
+                  label="Video sobre la historia de Montana Rum"
+                />
               </div>
             </div>
           </div>
@@ -710,8 +732,16 @@ export default function Home() {
               <div className="collection-carousel">
                 {/* Duplicar botellas para loop infinito */}
                 {[...productBottles, ...productBottles].map((bottle, index) => (
-                  <div className="collection-carousel__item" key={`${bottle.name}-${index}`}>
-                    <div className="collection-card neon-card">
+                  <div
+                    className="collection-carousel__item"
+                    key={`${bottle.name}-${index}`}
+                    aria-hidden={index >= productBottles.length || undefined}
+                  >
+                    <Link
+                      href={bottle.url}
+                      className="collection-card neon-card"
+                      tabIndex={index >= productBottles.length ? -1 : undefined}
+                    >
                       <div className="neon-card-glow"></div>
                       <div className="collection-card__media">
                         <div className="bottle-neon-effect"></div>
@@ -730,7 +760,7 @@ export default function Home() {
                         <h3 className="neon-card-title">{bottle.name}</h3>
                         <p>{bottle.description}</p>
                       </div>
-                    </div>
+                    </Link>
                   </div>
                 ))}
               </div>
@@ -952,17 +982,13 @@ export default function Home() {
 
               {/* Video Global */}
               <div className="presence-video-wrapper" data-animate data-delay="4">
-                <video
+                <LazyVideo
                   className="presence-video"
-                  autoPlay
-                  muted
-                  loop
-                  playsInline
+                  src="/global.mp4"
+                  poster="/global-poster.jpg"
                   title="Montana Rum - Presencia global"
-                  aria-label="Video sobre la presencia global de Montana Rum"
-                >
-                  <source src="/global.mp4" type="video/mp4" />
-                </video>
+                  label="Video sobre la presencia global de Montana Rum"
+                />
               </div>
             </div>
           </div>

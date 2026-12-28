@@ -1009,6 +1009,37 @@ section {
   display: block;
 }
 
+.hero__title .hero__brand {
+  font-size: 0.5em;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.35em;
+}
+
+/* El texto está completo en el HTML; solo se revela con la animación */
+.hero__title .hero__typewriter {
+  width: fit-content;
+  animation: heroTypewriter 1s steps(10, end) both;
+}
+
+@keyframes heroTypewriter {
+  from { clip-path: inset(-20% 100% -20% 0); }
+  to { clip-path: inset(-20% 0 -20% 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__title .hero__typewriter {
+    animation: none;
+  }
+}
+
+a.collection-card {
+  display: block;
+}
+
+.collection-carousel-wrapper:focus-within .collection-carousel {
+  animation-play-state: paused;
+}
+
 .hero__title .accent {
   color: var(--neon-red);
 }

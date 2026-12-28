@@ -193,7 +193,6 @@ export default function RootLayout({
       ],
       "category": "Bebidas Alcohólicas Premium",
       "productID": "MONTANA-RUM-3A",
-      "gtin": "",
       "offers": {
         "@type": "Offer",
         "availability": "https://schema.org/InStock",
@@ -250,7 +249,6 @@ export default function RootLayout({
       ],
       "category": "Bebidas Alcohólicas Premium",
       "productID": "MONTANA-RUM-4A",
-      "gtin": "",
       "offers": {
         "@type": "Offer",
         "availability": "https://schema.org/InStock",
@@ -307,7 +305,6 @@ export default function RootLayout({
       ],
       "category": "Bebidas Alcohólicas Premium",
       "productID": "MONTANA-RUM-5A",
-      "gtin": "",
       "offers": {
         "@type": "Offer",
         "availability": "https://schema.org/InStock",
@@ -434,12 +431,11 @@ export default function RootLayout({
     "@type": "VideoObject",
     "name": "Montana Rum - Presentación",
     "description": "Video promocional de Montana Rum - Ron premium del Caribe con influencia británica",
-    "thumbnailUrl": "https://ronmontana.site/logo1.png",
+    "thumbnailUrl": "https://ronmontana.site/presentacion-poster.jpg",
     // Formato completo con fecha, hora y zona horaria para evitar warnings
     "uploadDate": "2024-01-01T00:00:00+00:00",
-    "duration": "PT30S",
+    "duration": "PT8S",
     "contentUrl": "https://ronmontana.site/presentacion.mp4",
-    "embedUrl": "https://ronmontana.site",
     "publisher": {
       "@type": "Organization",
       "name": "Montana Rum",
