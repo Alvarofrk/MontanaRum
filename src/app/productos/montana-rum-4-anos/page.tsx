@@ -11,8 +11,20 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Montana Rum 4 Años | Ron Premium con Maduración Extendida",
     description: "Maduración extendida en barricas selectas. Especias cálidas, miel oscura y final persistente. S/ 80",
-    images: ["/ron4a.png"],
+    url: "https://ronmontana.site/productos/montana-rum-4-anos",
+    siteName: "Montana Rum",
+    locale: "es_ES",
+    images: [{ url: "/ron4a.png", alt: "Botella de Montana Rum 4 Años" }],
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Montana Rum 4 Años | Ron Premium con Maduración Extendida",
+    description: "Maduración extendida en barricas selectas. Especias cálidas, miel oscura y final persistente. S/ 80",
+    images: ["/ron4a.png"],
+  },
+  alternates: {
+    canonical: "https://ronmontana.site/productos/montana-rum-4-anos",
   },
 };
 
@@ -346,9 +358,7 @@ export default function MontanaRum4Anos() {
           <div className="responsibility-track">
             <span>Tomar bebidas alcohólicas en exceso es dañino</span>
             <span>Consumo responsable</span>
-            <span>Tomar bebidas alcoh
-
-              ólicas en exceso es dañino</span>
+            <span>Tomar bebidas alcohólicas en exceso es dañino</span>
             <span>Consumo responsable</span>
             <span>Tomar bebidas alcohólicas en exceso es dañino</span>
             <span>Consumo responsable</span>

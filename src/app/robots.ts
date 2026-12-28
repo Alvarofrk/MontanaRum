@@ -7,7 +7,8 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: '*',
       allow: '/',
-      disallow: ['/api/', '/_next/', '/.next/'],
+      // No bloquear /_next/: Google necesita los estilos y scripts para ver la página.
+      disallow: '/api/',
     },
     sitemap: `${baseUrl}/sitemap.xml`,
   }

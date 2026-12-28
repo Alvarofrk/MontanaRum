@@ -11,8 +11,20 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Montana Rum 3 Años | Ron Premium del Caribe",
     description: "Blend joven con carácter. Notas de caña fresca, vainilla suave y roble caribeño. S/ 60",
-    images: ["/ron3a.png"],
+    url: "https://ronmontana.site/productos/montana-rum-3-anos",
+    siteName: "Montana Rum",
+    locale: "es_ES",
+    images: [{ url: "/ron3a.png", alt: "Botella de Montana Rum 3 Años" }],
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Montana Rum 3 Años | Ron Premium del Caribe",
+    description: "Blend joven con carácter. Notas de caña fresca, vainilla suave y roble caribeño. S/ 60",
+    images: ["/ron3a.png"],
+  },
+  alternates: {
+    canonical: "https://ronmontana.site/productos/montana-rum-3-anos",
   },
 };
 
@@ -354,9 +366,7 @@ export default function MontanaRum3Anos() {
           <div className="responsibility-track">
             <span>Tomar bebidas alcohólicas en exceso es dañino</span>
             <span>Consumo responsable</span>
-            <span>Tomar bebidas alcoh
-
-              ólicas en exceso es dañino</span>
+            <span>Tomar bebidas alcohólicas en exceso es dañino</span>
             <span>Consumo responsable</span>
             <span>Tomar bebidas alcohólicas en exceso es dañino</span>
             <span>Consumo responsable</span>

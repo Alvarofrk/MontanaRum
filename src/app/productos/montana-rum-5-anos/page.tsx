@@ -11,8 +11,20 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Montana Rum 5 Años | Expresión Insignia Premium",
     description: "Nuestra expresión insignia. Complejidad de seis islas, refinamiento británico, alma caribeña. S/ 90",
-    images: ["/ron5a.png"],
+    url: "https://ronmontana.site/productos/montana-rum-5-anos",
+    siteName: "Montana Rum",
+    locale: "es_ES",
+    images: [{ url: "/ron5a.png", alt: "Botella de Montana Rum 5 Años" }],
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Montana Rum 5 Años | Expresión Insignia Premium",
+    description: "Nuestra expresión insignia. Complejidad de seis islas, refinamiento británico, alma caribeña. S/ 90",
+    images: ["/ron5a.png"],
+  },
+  alternates: {
+    canonical: "https://ronmontana.site/productos/montana-rum-5-anos",
   },
 };
 
@@ -30,7 +42,7 @@ export default function MontanaRum5Anos() {
     "image": [
       "https://ronmontana.site/ron5a.png"
     ],
-    "category": "Be bidas Alcohólicas Premium",
+    "category": "Bebidas Alcohólicas Premium",
     "productID": "MONTANA-RUM-5A",
     "offers": {
       "@type": "Offer",
@@ -346,9 +358,7 @@ export default function MontanaRum5Anos() {
           <div className="responsibility-track">
             <span>Tomar bebidas alcohólicas en exceso es dañino</span>
             <span>Consumo responsable</span>
-            <span>Tomar bebidas alcoh
-
-              ólicas en exceso es dañino</span>
+            <span>Tomar bebidas alcohólicas en exceso es dañino</span>
             <span>Consumo responsable</span>
             <span>Tomar bebidas alcohólicas en exceso es dañino</span>
             <span>Consumo responsable</span>
