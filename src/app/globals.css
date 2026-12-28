@@ -883,11 +883,11 @@ section {
    ============================================ */
 
 .hero {
-  min-height: auto;
-  height: calc(100vh - 120px);
+  min-height: calc(100vh - 120px);
   display: flex;
   align-items: center;
-  padding-top: 5rem;
+  /* Deja libre el alto del encabezado fijo (unos 117px) */
+  padding-top: 8.5rem;
   padding-bottom: 1rem;
   position: relative;
   overflow: hidden;
@@ -898,7 +898,7 @@ section {
   .hero {
     height: auto;
     min-height: calc(100vh - 100px);
-    padding-top: 5rem;
+    padding-top: 8.5rem;
     padding-bottom: 2rem;
   }
 }
